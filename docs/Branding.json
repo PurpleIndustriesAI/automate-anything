@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "project": "Automate Anything",
+  "repository_slug": "automate-anything",
+  "brand": "Purple Industries",
+  "url_policy": "no upstream endorsement or linked runtime",
+  "window_title": "Automate Anything",
+  "preferred_presentation": {
+    "name": "DeskDive Guide",
+    "status": "proposal_only",
+    "workspace_scope": "approved local synthetic window only",
+    "upstream_license": "MIT OR Apache-2.0",
+    "uses_upstream_code": false
+  },
+  "fallback": {
+    "name": "Standalone pasteable guide",
+    "path": "../START_HERE.md",
+    "status": "available as text"
+  },
+  "assets": [
+    {
+      "path": "../assets/Automate_Anything_Icon.svg",
+      "alt": "Automate Anything, a purple workflow mark",
+      "license": "MIT",
+      "author_model": "Astra 6.2"
+    },
+    {
+      "path": "../assets/Automate_Anything_Lockup.svg",
+      "alt": "Automate Anything by Purple Industries",
+      "license": "MIT",
+      "author_model": "Astra 6.2"
+    },
+    {
+      "path": "../assets/Proof_Badges.svg",
+      "alt": "MIT license, 25 offline tests, source preview",
+      "license": "MIT",
+      "author_model": "Astra 6.2"
+    },
+    {
+      "path": "../assets/Workflow_Map.svg",
+      "alt": "Workflow: describe the task, clarify essentials, work within scope, verify the result",
+      "license": "MIT",
+      "author_model": "Astra 6.2"
+    }
+  ],
+  "contrast": [
+    {
+      "foreground": "#FFFFFF",
+      "background": "#4C1D95",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#24113F",
+      "background": "#F5F0FF",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "#4C1D95",
+      "background": "#F5F0FF",
+      "minimum": 4.5
+    }
+  ]
+}

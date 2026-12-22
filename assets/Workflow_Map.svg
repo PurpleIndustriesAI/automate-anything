@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="128" viewBox="0 0 744 128" role="img" aria-labelledby="t d">
+<title id="t">Automate Anything workflow</title>
+<desc id="d">Describe the whole task, clarify only essentials, work within approved scope, and verify the result.</desc>
+<rect x="1" y="1" width="742" height="126" rx="26" fill="#F5F0FF" stroke="#C4A7F5"/>
+<rect x="21" y="28" width="153" height="71" rx="15" fill="#4C1D95"/>
+<rect x="204" y="28" width="153" height="71" rx="15" fill="#FFFFFF" stroke="#4C1D95"/>
+<rect x="387" y="28" width="153" height="71" rx="15" fill="#FFFFFF" stroke="#4C1D95"/>
+<rect x="570" y="28" width="153" height="71" rx="15" fill="#4C1D95"/>
+<path d="M181 63h14m-5-5 5 5-5 5m174-5h14m-5-5 5 5-5 5m174-5h14m-5-5 5 5-5 5" stroke="#4C1D95" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g text-anchor="middle" font-family="system-ui,sans-serif">
+<text x="97" y="59" font-weight="700" font-size="17" fill="#FFFFFF">1. Describe</text><text x="97" y="81" font-size="13" fill="#FFFFFF">Whole task</text>
+<text x="281" y="59" font-weight="700" font-size="17" fill="#24113F">2. Clarify</text><text x="281" y="81" font-size="13" fill="#4C1D95">Only essentials</text>
+<text x="464" y="59" font-weight="700" font-size="17" fill="#24113F">3. Work</text><text x="464" y="81" font-size="13" fill="#4C1D95">Approved scope</text>
+<text x="647" y="59" font-weight="700" font-size="17" fill="#FFFFFF">4. Verify</text><text x="647" y="81" font-size="13" fill="#FFFFFF">Observed result</text>
+</g>
+</svg>

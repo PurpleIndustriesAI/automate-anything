@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="40" viewBox="0 0 456 40" role="img" aria-labelledby="t d">
+<title id="t">Source preview status</title>
+<desc id="d">MIT license, 25 offline tests, and source preview.</desc>
+<rect x="1" y="2" width="103" height="36" rx="11" fill="#4C1D95"/>
+<rect x="112" y="2" width="151" height="36" rx="11" fill="#F5F0FF" stroke="#4C1D95"/>
+<rect x="271" y="2" width="184" height="36" rx="11" fill="#F5F0FF" stroke="#4C1D95"/>
+<text x="52" y="25" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif" fill="#FFFFFF" font-weight="700">MIT license</text>
+<text x="188" y="25" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif" fill="#24113F" font-weight="700">25 offline tests</text>
+<text x="363" y="25" text-anchor="middle" font-size="15" font-family="system-ui,sans-serif" fill="#24113F" font-weight="700">Source preview</text>
+</svg>

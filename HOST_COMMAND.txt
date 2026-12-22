@@ -1,0 +1,6 @@
+Local source verification, no installation:
+Windows: py -3 -B -m unittest discover -s tests -v
+Windows: py -3 -B tests/validate_package.py
+macOS and Linux: python3 -B -m unittest discover -s tests -v
+macOS and Linux: python3 -B tests/validate_package.py
+All commands work from the extracted package root.

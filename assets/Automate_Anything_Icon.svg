@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="brandTitle brandDesc">
+<title id="brandTitle">Automate Anything</title>
+<desc id="brandDesc">Three bright workflow nodes on a deep purple square, ending in a verified check.</desc>
+<rect x="2" y="2" width="124" height="124" rx="27" fill="#4C1D95"/>
+<path d="M31 35h24l12 14v24" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="30" cy="35" r="7" fill="#EDE0FF"/>
+<circle cx="57" cy="38" r="7" fill="#FFFFFF"/>
+<rect x="47" y="68" width="50" height="34" rx="11" fill="#F5F0FF"/>
+<path d="m59 85 8 8 15-15" fill="none" stroke="#4C1D95" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

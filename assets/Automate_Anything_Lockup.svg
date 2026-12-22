@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="180" viewBox="0 0 680 180" role="img" aria-labelledby="lockupTitle lockupDesc">
+<title id="lockupTitle">Automate Anything by Purple Industries</title>
+<desc id="lockupDesc">Deep purple workflow icon alongside the Automate Anything and Purple Industries wordmark.</desc>
+<rect x="3" y="3" width="674" height="174" rx="30" fill="#F5F0FF" stroke="#4C1D95" stroke-width="2"/>
+<g transform="translate(25 25) scale(1.02)">
+<rect width="126" height="126" rx="27" fill="#4C1D95"/>
+<path d="M31 35h24l12 14v24" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="30" cy="35" r="7" fill="#EDE0FF"/>
+<circle cx="57" cy="38" r="7" fill="#FFFFFF"/>
+<rect x="47" y="68" width="50" height="34" rx="11" fill="#F5F0FF"/>
+<path d="m59 85 8 8 15-15" fill="none" stroke="#4C1D95" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="182" y="92" fill="#24113F" font-family="system-ui, sans-serif" font-size="48" font-weight="720">Automate Anything</text>
+<text x="184" y="130" fill="#4C1D95" font-family="system-ui, sans-serif" font-size="24" font-weight="600">Purple Industries</text>
+</svg>

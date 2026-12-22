@@ -1,0 +1,1 @@
+No client program is included. Paste the block from START_HERE.md into an existing chat. Append your own task, scope and preferred result. Do not paste secrets or reference other people's records without authority. Qwen 4 35B users can also include docs/MODEL_PROFILES.md.

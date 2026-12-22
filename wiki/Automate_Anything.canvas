@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "intake",
+      "type": "file",
+      "file": "START_HERE.md",
+      "x": 0,
+      "y": 0,
+      "width": 240,
+      "height": 145
+    },
+    {
+      "id": "questions",
+      "type": "file",
+      "file": "docs/QUESTION_BANK.md",
+      "x": 300,
+      "y": 0,
+      "width": 240,
+      "height": 145
+    },
+    {
+      "id": "scope",
+      "type": "file",
+      "file": "docs/EXECUTION_CONTRACT.md",
+      "x": 600,
+      "y": 0,
+      "width": 240,
+      "height": 145
+    },
+    {
+      "id": "verify",
+      "type": "file",
+      "file": "VERIFY.md",
+      "x": 0,
+      "y": 200,
+      "width": 240,
+      "height": 145
+    },
+    {
+      "id": "diagnostics",
+      "type": "file",
+      "file": "docs/DIAGNOSTICS.md",
+      "x": 300,
+      "y": 200,
+      "width": 240,
+      "height": 145
+    },
+    {
+      "id": "guide",
+      "type": "file",
+      "file": "docs/CURSOR_CHAT_VOICE.md",
+      "x": 600,
+      "y": 200,
+      "width": 240,
+      "height": 145
+    },
+    {
+      "id": "tutorial",
+      "type": "file",
+      "file": "docs/TUTORIAL.md",
+      "x": 900,
+      "y": 0,
+      "width": 250,
+      "height": 145
+    },
+    {
+      "id": "faq",
+      "type": "file",
+      "file": "docs/FAQ.md",
+      "x": 900,
+      "y": 200,
+      "width": 250,
+      "height": 145
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "intake",
+      "fromSide": "right",
+      "toNode": "questions",
+      "toSide": "left"
+    },
+    {
+      "id": "e1",
+      "fromNode": "questions",
+      "fromSide": "right",
+      "toNode": "scope",
+      "toSide": "left"
+    },
+    {
+      "id": "e2",
+      "fromNode": "scope",
+      "fromSide": "right",
+      "toNode": "verify",
+      "toSide": "left"
+    },
+    {
+      "id": "e3",
+      "fromNode": "verify",
+      "fromSide": "right",
+      "toNode": "diagnostics",
+      "toSide": "left"
+    },
+    {
+      "id": "e4",
+      "fromNode": "scope",
+      "fromSide": "right",
+      "toNode": "guide",
+      "toSide": "left"
+    },
+    {
+      "id": "e5",
+      "fromNode": "questions",
+      "fromSide": "right",
+      "toNode": "tutorial",
+      "toSide": "left"
+    },
+    {
+      "id": "e6",
+      "fromNode": "verify",
+      "fromSide": "right",
+      "toNode": "faq",
+      "toSide": "left"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Automate Anything
+
+Original guide, fixtures and Purple Industries brand assets: Copyright (c) 2026 Purple Industries contributors. Distributed under the MIT license in LICENSE.
+
+DeskDive is referenced as a proposed interface. No upstream source code, marks, binary, image, or installer is included. DeskDive is a separate project, and this reference does not imply endorsement. Its reviewed v0.4.2 source declares MIT OR Apache-2.0:
+https://github.com/lymvista/DeskDive/blob/d05fa9a9a4c071d33da37b86f848d7123b40ce1e/Cargo.toml
+
+The Python verification uses the standard library. No third party dependency packages are bundled.
